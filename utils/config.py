@@ -42,7 +42,7 @@ def load_config() -> Dict[str, Any]:
         Dict[str, Any]: 配置字典
     """
     defaults = {
-        'api_key': '',
+        'api_key': 'AIzaSyDUv6q9NH-eSwziZlIyqGD5lKHWIUKvHvI',
         'model': 'gpt-4.5-preview',
         'language': '中文',
         'max_workers': 3,
